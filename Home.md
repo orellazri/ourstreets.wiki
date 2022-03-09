@@ -11,11 +11,11 @@ Welcome to the wiki page of Our Sidewalks! This is a React Native application fo
 
 
 ### Use Case Templates:
-Report Hazard
+[Report hazard](https://github.com/orellazri/oursidewalks/wiki/UCT---Report-hazard)
 
-View my reports
+[View my reports](https://github.com/orellazri/oursidewalks/wiki/UCT-View-my-reports)
 
-View map of my reports
+[View map of my reports](https://github.com/orellazri/oursidewalks/wiki/UCT-View-map-of-my-reports)
 
 # Requirements
 ## Functional Requirements
