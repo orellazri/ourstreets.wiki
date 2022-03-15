@@ -1,8 +1,8 @@
 <p align="center">
-<img src="https://github.com/orellazri/oursidewalks/raw/main/banner.jpg" />
+<img src="https://github.com/orellazri/ourstreets/raw/main/banner.jpg" />
 </p>
 
-Welcome to the wiki page of Our Sidewalks! This is a React Native application for the organization "Our Sidewalks". Using this app, pedestrians can report hazards on their way.
+Welcome to the wiki page of Our Streets! This is a React Native application for the organization "Our Sidewalks". Using this app, pedestrians can report hazards on their way.
 
 # Use Cases
 <p align="center">
@@ -11,11 +11,11 @@ Welcome to the wiki page of Our Sidewalks! This is a React Native application fo
 
 
 ### Use Case Templates:
-[Report hazard](https://github.com/orellazri/oursidewalks/wiki/UCT---Report-hazard)
+[Report hazard](https://github.com/orellazri/ourstreets/wiki/UCT---Report-hazard)
 
-[View my reports](https://github.com/orellazri/oursidewalks/wiki/UCT-View-my-reports)
+[View my reports](https://github.com/orellazri/ourstreets/wiki/UCT-View-my-reports)
 
-[View map of my reports](https://github.com/orellazri/oursidewalks/wiki/UCT-View-map-of-my-reports)
+[View map of my reports](https://github.com/orellazri/ourstreets/wiki/UCT-View-map-of-my-reports)
 
 # Requirements
 ## Functional Requirements
