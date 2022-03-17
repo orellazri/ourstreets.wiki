@@ -5,5 +5,5 @@
 
 # Database Architecture
 <p align="center">
-<img src="https://user-images.githubusercontent.com/32670283/158778665-e67c5cde-3966-4974-b273-e7997263679b.png" />
+<img src="https://user-images.githubusercontent.com/32670283/158785014-7fd09f86-8282-408b-a9c0-4c0f38c5e205.png" />
 </p>
