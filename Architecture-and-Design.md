@@ -67,7 +67,7 @@ app_info: {
 ## Access Control
 Collection|User|Admin
 ---|---|---
-users|None|R/W
+users|-|R/W
 reports|R/W|R/W
 hazard_type|R|R/W
 responsible|-|R/W
