@@ -17,50 +17,50 @@ The representation of these collections will be as follows:
 
 **NOTE**: There are no `id` fields in this application since the name of the document is its identifier.
 
-```json
-"users": {
-    "email": string,
-    "full_name": string
+```
+users: {
+    email: string,
+    full_name: string
 }
 
-"reports": {
-    "user_id": string,
-    "hazard_type": string,
-    "location": GeoPoint,
-    "photos": array<string>,
-    "freetext": string,
-    "consent": boolean,
-    "created_at": timestamp
+reports: {
+    user_id: string,
+    hazard_type: string,
+    location: GeoPoint,
+    photos: array<string>,
+    freetext: string,
+    consent: boolean,
+    created_at: timestamp
 }
 
-"hazard_type": {
-    "title": string,
-    "icon": string,
-    "fields": array<string>,
-    "good_images": array<string>,
-    "bad_images": array<string>
+hazard_type: {
+    title: string,
+    icon: string,
+    fields: array<string>,
+    good_images: array<string>,
+    bad_images: array<string>
 }
 
-"responsible": {
-    "hazard_type": string,
-    "location": GeoPoint,
-    "email": string
+responsible: {
+    hazard_type: string,
+    location: GeoPoint,
+    email: string
 }
 
-"post_news": {
-   "title": string,
-   "text": string,
-   "image": string,
-   "link": string 
+post_news: {
+   title: string,
+   text: string,
+   image: string,
+   link: string 
 }
 
-"news": {
-    "text": string
+news: {
+    text: string
 }
 
-"app_info": {
-    "key": string,
-    "value": string
+app_info: {
+    key: string,
+    value: string
 }
 ```
 
