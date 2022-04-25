@@ -75,4 +75,4 @@ post_news|R|R/W
 news|R|R/W
 app_info|R|R/W
 
-*R: Read, W: Write, R/W: Read and Write, -: None*
+***R**: Read, **W**: Write, **R/W**: Read and Write, **-**: None*
