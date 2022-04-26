@@ -1,7 +1,8 @@
-<h2> Testing Strategy <\h2>
+### Testing Strategy
+
 TBA
 
-<h2> Test Cases <\h2>
+### Test Cases
 
 |Test ID|Test Description|Pre Condition|Test Steps|Test Data (inputs)|Expected Results|Actual Results|Pass/Fail|Severity|
 |---|---|---|---|---|---|---|---|---|
@@ -21,9 +22,9 @@ TBA
 |14|Media screen|
 |15|Reports map screen|
 
-<h2> Notes <\h2>
+### Notes
 
-1. Severity - optional <br>
+1. Severity - optional
 2. Tests currently divided mostly by screens, then by actions within them.
 3. Possible to reduce test cases by combinations (camera + type_1, gallery+type_2, etc.)
 4. Test DB and mail system?
