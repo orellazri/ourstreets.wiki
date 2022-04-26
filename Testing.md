@@ -1,3 +1,8 @@
+<h2> Testing Strategy <\h2>
+TBA
+
+<h2> Test Cases <\h2>
+
 |Test ID|Test Description|Pre Condition|Test Steps|Test Data (inputs)|Expected Results|Actual Results|Pass/Fail|Severity|
 |---|---|---|---|---|---|---|---|---|
 |01|App's home page screen|||
@@ -15,3 +20,13 @@
 |13|Who we are screen|
 |14|Media screen|
 |15|Reports map screen|
+
+<h2> Notes <\h2>
+
+1. Severity - optional <br>
+2. Tests currently divided mostly by screens, then by actions within them.
+3. Possible to reduce test cases by combinations (camera + type_1, gallery+type_2, etc.)
+4. Test DB and mail system?
+5. Iterations - a test case might fail the first time like Noa wanted but pass after a fix
+6. Update risks, make sure tests relate to requirements
+7. unit tests? automatic scripts?
