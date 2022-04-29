@@ -22,7 +22,11 @@
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579774-9c069b58-dbbc-4e48-a4ae-57f312403f84.png" />
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579782-d09e68fb-bb44-47fd-b2cf-7e75e504eedc.png" />
 
----
-|Personal Reports History|Reports Map|Media Feed|About The Organization|
-|---|---|---|---|
-|<img width="250" src="https://user-images.githubusercontent.com/32670283/158579755-4a1916e8-1f37-4f85-885a-238d0fa0fb61.png" /><img width="250" src="https://user-images.githubusercontent.com/32670283/158579764-44ee90cb-8011-48b5-bdfd-04e84180cc42.png" />|<img width="250" src="https://user-images.githubusercontent.com/32670283/158579884-0cd1a8e8-af59-4453-9a30-d58c69f08ea5.png" />|<img width="250" src="https://user-images.githubusercontent.com/32670283/158579820-6028d9d0-eb8a-4895-9f7b-4b104fe077e5.png" />|<img width="250" src="https://user-images.githubusercontent.com/32670283/158579810-360a7242-22bb-4001-a8f0-e7ec363c9a65.png" />|
+### Personal Reports History
+<img width="250" src="https://user-images.githubusercontent.com/32670283/158579755-4a1916e8-1f37-4f85-885a-238d0fa0fb61.png" />
+<img width="250" src="https://user-images.githubusercontent.com/32670283/158579764-44ee90cb-8011-48b5-bdfd-04e84180cc42.png" />
+
+###
+|Reports Map|Media Feed|About & Contact|
+|---|---|---|
+|<img width="250" src="https://user-images.githubusercontent.com/32670283/158579884-0cd1a8e8-af59-4453-9a30-d58c69f08ea5.png" />|<img width="250" src="https://user-images.githubusercontent.com/32670283/158579820-6028d9d0-eb8a-4895-9f7b-4b104fe077e5.png" />|<img width="250" src="https://user-images.githubusercontent.com/32670283/158579810-360a7242-22bb-4001-a8f0-e7ec363c9a65.png" />|
