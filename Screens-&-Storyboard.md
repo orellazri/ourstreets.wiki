@@ -26,7 +26,7 @@
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579755-4a1916e8-1f37-4f85-885a-238d0fa0fb61.png" />
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579764-44ee90cb-8011-48b5-bdfd-04e84180cc42.png" />
 
-###
+### Other Options
 |Reports Map|Media Feed|About & Contact|
 |---|---|---|
 |<img width="250" src="https://user-images.githubusercontent.com/32670283/158579884-0cd1a8e8-af59-4453-9a30-d58c69f08ea5.png" />|<img width="250" src="https://user-images.githubusercontent.com/32670283/158579820-6028d9d0-eb8a-4895-9f7b-4b104fe077e5.png" />|<img width="250" src="https://user-images.githubusercontent.com/32670283/158579810-360a7242-22bb-4001-a8f0-e7ec363c9a65.png" />|
