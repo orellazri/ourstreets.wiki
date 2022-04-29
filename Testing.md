@@ -5,7 +5,7 @@ TBA
 ### Test Cases
 
 |Test ID|Test Description|Pre Condition|Test Steps|Test Data (inputs)|Expected Results|Actual Results|Pass/Fail|Severity|
-|---|---|---|---|---|---|---|---|---|
+|:-:|---|---|---|---|---|---|---|---|
 |01|App's home page screen|||
 |02|Reporting a hazard using the camera|
 |03|Reporting a hazard using the gallery|
