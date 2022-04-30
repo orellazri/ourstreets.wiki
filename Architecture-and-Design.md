@@ -20,7 +20,8 @@ The representation of these collections will be as follows:
 ```
 users: {
     email: string,
-    full_name: string
+    full_name: string,
+    phone: string
 }
 
 reports: {
