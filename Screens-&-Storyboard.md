@@ -1,7 +1,11 @@
+
 ### Reporting a Hazard
 
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158578680-3c7c1b54-0282-477a-8fd0-c2294ad43f7f.png" />
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158578692-f07a6746-d903-470c-af16-9fc6411734bb.png" />
+<br>
+<img width="250" src="https://user-images.githubusercontent.com/99403939/166322478-12081e8a-b19f-40d8-893e-a799bcc0cd1d.png" />
+<img width="250" src="https://user-images.githubusercontent.com/99403939/166322353-a277b121-4552-42b3-ac93-f07ca23a15bc.png" />
 <br>
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579456-45834a7a-1676-475b-a439-32547a6d3750.png" />
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579585-7c432993-2a16-4663-9f5a-b3fd2ff47709.png" />
@@ -17,6 +21,7 @@
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579744-1af865b7-70ae-4174-87d0-b01fbe84a4e5.png" />
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579750-477e1a5b-6323-41fd-8aa1-ce534656304e.png" />
 <br>
+<img width="250" src="https://user-images.githubusercontent.com/99403939/166323084-8fe92760-1d7f-4837-a17a-82ddf093d1fa.png" />
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579753-dc708a76-5e53-4124-a9fd-3d2d6d19ab80.png" />
 
 ### Options Menu (Drop-down)
