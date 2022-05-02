@@ -1,8 +1,21 @@
 ## Testing Strategy
 
-```diff
-- TBA
-```
+* **Exhaustive testing is impossible.** <br>
+Accepting this fact and keeping in mind that our time for this project is limited and therefore should be spent with care, 
+we have decided to focus our testing efforts mostly on the core function of the app, the Report process. <br><br>
+
+* **The Report a Hazard process is the main purpose of the app.** <br>
+Realizing that, we have designed most of our test cases to revolve around this process, testing different key aspects of it. <br> 
+We aim for our tests to give us and the organization confidence in the Report a Hazard Process, in terms of both visual and functional performance. <br><br>
+
+* **Smart testing is better testing.** <br>
+For the sake of efficiency and in attempt to save some precious time, we decided to combine some of the tests together (insert some of the _hazard type_ tests into the _reporting a hazard using a camera or gallery_ tests, for example). <br><br>
+
+* **Start small, then build up.** <br>
+In addition to System Tests we wrote here, we will be adding as many Unit Tests as we can manage before Delivery Day. <br>
+We did some research and decided to use Jest and the React Testing Library to write them. <br><br>
+---
+
 
 ## Test Cases
 
@@ -50,11 +63,3 @@
 |05 |Sign-in via Facebook                 |
 |06 |Sign-in via Google                   |
 |14 |Media screen                         |
-
-```diff
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
-```
