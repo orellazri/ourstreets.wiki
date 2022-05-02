@@ -9,12 +9,14 @@
 <br>
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579677-0ba7f424-3773-489e-a034-9d04ac545aa0.png" />
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579702-6083fd76-8455-4815-bee5-b66b138424df.png" />
+<br>
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579942-6e24ad8c-eedf-464d-8a28-b479b7a361e4.png" />
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158580060-f752ff0d-18bb-4703-83b4-3f3d44dbcf6d.png" />
 <br>
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579739-f889912c-3c6f-411d-abb5-43d4dd7de3fc.png" />
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579744-1af865b7-70ae-4174-87d0-b01fbe84a4e5.png" />
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579750-477e1a5b-6323-41fd-8aa1-ce534656304e.png" />
+<br>
 <img width="250" src="https://user-images.githubusercontent.com/32670283/158579753-dc708a76-5e53-4124-a9fd-3d2d6d19ab80.png" />
 
 ### Options Menu (Drop-down)
