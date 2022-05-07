@@ -2,7 +2,7 @@
 - The application will use the phone’s GPS to determine the user’s coordinates
 - The application will use the mobile phone’s camera to take photos
 - The application will upload the photos taken to a remote storage on Firebase
-- The application will be able to upload photos in the formats: jpg, png, bmp, heic
+- The application will be able to upload photos in a jpg format
 
 ## Non Functional Requirements
 - The main colors will be red and yellow
