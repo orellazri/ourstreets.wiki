@@ -4,7 +4,7 @@
 - Users would be able to attach photos to their hazard report, either via their phone's camera or gallery. 
 - The app will upload the attached photos to a remote storage on Firebase.
 - The app will support .jpg format for the attached photos.
-- The organization's administration would have access to a seperate WEB app where they could download Excel reports with all the reports made on the app.  
+- The organization's administration would have access to a seperate WEB app where they could download Excel tables with data of all the hazard reports.  
 
 
 ## Non Functional Requirements
