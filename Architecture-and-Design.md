@@ -36,6 +36,7 @@ reports: {
 
 hazard_type: {
     title: string,
+    order: number,
     icon: string,
     fields: array<string>,
     good_images: array<string>,
@@ -59,8 +60,7 @@ news: {
     text: string
 }
 
-app_info: {
-    key: string,
+meta: {
     value: string
 }
 ```
